@@ -1,0 +1,23 @@
+module ghostpoolproxy
+
+go 1.25.0
+
+require (
+	github.com/elazarl/goproxy v1.8.2
+	github.com/go-i2p/go-sam-go v0.33.0
+	github.com/go-i2p/i2pkeys v0.33.92
+)
+
+require (
+	github.com/go-i2p/crypto v0.0.1 // indirect
+	github.com/go-i2p/logger v0.0.1 // indirect
+	github.com/oklog/ulid/v2 v2.1.1 // indirect
+	github.com/samber/lo v1.52.0 // indirect
+	github.com/samber/oops v1.19.3 // indirect
+	github.com/sirupsen/logrus v1.9.3 // indirect
+	go.opentelemetry.io/otel v1.38.0 // indirect
+	go.opentelemetry.io/otel/trace v1.38.0 // indirect
+	golang.org/x/net v0.43.0 // indirect
+	golang.org/x/sys v0.37.0 // indirect
+	golang.org/x/text v0.30.0 // indirect
+)
